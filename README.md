@@ -1,204 +1,131 @@
+<h1 align="center">G R E J</h1>
+
 <p align="center">
-  <img src="./download.svg" width="100%" alt="GREJ — Developer. Builder. Observer." />
+  <samp>developer · builder · observer</samp>
 </p>
 
 <p align="center">
-  <b>Code with intention. Build with curiosity.</b>
+  <img src="https://media.tenor.com/9y0nKYbnYmcAAAAM/vagabond.gif" width="240" alt="Black-and-white Vagabond manga animation of a samurai in the rain" />
+  &nbsp;
+  <img src="https://media.tenor.com/YYb3sIAHQcIAAAAM/berserk-berserk-manga.gif" width="240" alt="Black-and-white Berserk manga animation of Guts with his sword" />
 </p>
 
 <p align="center">
-  Native applications · Custom interfaces · Systems · Web experiments
-</p>
-
-<p align="center">
-  <a href="#about">About</a>
-  &nbsp; / &nbsp;
-  <a href="#stack">Stack</a>
-  &nbsp; / &nbsp;
-  <a href="#what-i-build">Projects</a>
-  &nbsp; / &nbsp;
-  <a href="#philosophy">Philosophy</a>
-  &nbsp; / &nbsp;
-  <a href="#github-activity">Activity</a>
-</p>
-
-<br />
-
-<p align="center">
-  <a href="https://tenor.com/view/spirited-away-spirited-away-anime-gif-7312969">
-    <img src="https://media1.tenor.com/m/WrQPC-eptJ0AAAAd/spirited-away.gif" width="600" alt="A train travelling across the water in Spirited Away" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>Some ideas need a destination. Others just need a beginning.</sub>
+  <sub>Learning the craft. One project at a time.</sub>
 </p>
 
 <br />
 
 ## About
 
-I’m **GREJ** — a developer, builder, and observer.
+I build **native applications, custom interfaces, and things for the web**.
 
-I build interfaces and native applications, write web code, and explore the systems underneath them. I like understanding how something works, then finding a way to make it clearer, faster, or more enjoyable to use.
+I’m interested in both sides of software: what happens underneath an application, and what someone experiences when they use it. That takes me from C++ and rendering to layouts, interactions, and small visual details.
 
-My interests sit somewhere between **engineering and visual design**. Memory, rendering, and application logic interest me just as much as spacing, typography, and the timing of an animation.
+Some projects start with a practical problem. Others start with curiosity. Both belong here.
 
-This profile is a collection of things I’m building, things I’m learning, and experiments that started with a simple question:
-
-> What happens if I try this?
+- Building interfaces with **C++, ImGui, DX11, and Win32**
+- Writing **C#, Python, and web code**
+- Exploring **systems, UI/UX, and application design**
+- Making experiments to understand unfamiliar ideas
 
 <br />
 
 ## Stack
 
-| Area | Tools |
+| | |
 | :--- | :--- |
 | **Languages** | C++ · C# · Python · JavaScript |
-| **Native development** | Win32 · DirectX 11 |
-| **Custom interfaces** | ImGui |
-| **Frontend** | React · Next.js |
-| **Backend** | Node.js |
-
-The tools change with the problem. The interest stays the same: understanding enough to build something thoughtfully.
+| **Native** | Win32 · DirectX 11 · ImGui |
+| **Web** | React · Next.js · Node.js |
+| **Interests** | Systems · UI/UX · Rendering · Creative experiments |
 
 <br />
 
-<p align="center">
-  <a href="https://tenor.com/view/computer-typing-aesthetic-anime-gif-18636675">
-    <img src="https://media1.tenor.com/m/1uklp9zqO3oAAAAd/computer-typing.gif" width="500" alt="Anime scene of hands typing on a keyboard" />
-  </a>
-</p>
+## Projects
 
-<p align="center">
-  <sub>An idea becomes easier to understand once it exists.</sub>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Interfaces</h3>
+      <p>Custom controls, deliberate layouts, and motion that helps an interaction make sense.</p>
+      <sub>UI / UX / PIXELS / MOTION</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Systems</h3>
+      <p>Exploring the machinery underneath an application, from operating system behaviour to rendering.</p>
+      <sub>C++ / WIN32 / DX11</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Web</h3>
+      <p>Frontend and backend ideas turned into tools and experiences you can open in a browser.</p>
+      <sub>REACT / NEXT.JS / NODE.JS</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Experiments</h3>
+      <p>Small prototypes, unfamiliar techniques, and questions worth answering through code.</p>
+      <sub>BUILD / TEST / LEARN</sub>
+    </td>
+  </tr>
+</table>
 
-<br />
-
-## What I Build
-
-### Interfaces
-
-Custom UI built around the details: layout, interaction, pixels, and motion.
-
-I’m interested in interfaces that communicate clearly and feel responsive. A useful animation, a well-placed control, or a quieter layout can change how an entire application feels.
-
-**Interests:** ImGui · custom controls · UI/UX · rendering · interaction design
-
-### Native Applications & Systems
-
-Software close to the machine.
-
-I explore how applications interact with the operating system, how rendering reaches the screen, and how implementation choices affect performance and behaviour.
-
-**Interests:** C++ · Win32 · DX11 · application architecture · debugging
-
-### Web
-
-Frontend and backend ideas made accessible through a browser.
-
-A place to explore layouts, build useful tools, and connect an interface to the logic behind it.
-
-**Interests:** React · Next.js · Node.js · application interfaces
-
-### Experiments
-
-Small ideas with room to become something unexpected.
-
-A prototype can answer a question, reveal a limitation, or teach me a technique. Sometimes that is the whole purpose of building it.
-
-**Interests:** Python · prototypes · unfamiliar tools · creative coding
-
-<br />
-
-<p align="center">
-  <a href="https://github.com/grejlovescode?tab=repositories">
-    <b>Browse my repositories →</b>
-  </a>
+<p align="right">
+  <a href="https://github.com/grejlovescode?tab=repositories">View repositories →</a>
 </p>
 
 <br />
 
 ---
 
+<p align="center">
+  <img src="https://media.tenor.com/vapdwHzWOkIAAAAM/musashi-musashi-miyamoto.gif" width="240" alt="Black-and-white manga animation of Musashi with his hands folded" />
+  &nbsp;
+  <img src="https://media.tenor.com/_YsTB7bPTs8AAAAM/guts-berserk-berserk.gif" width="240" alt="Black-and-white manga animation of Guts resting in the grass" />
+</p>
+
+<br />
+
 ## Philosophy
 
-> Pay attention. Make something. Learn from what happens.
+> The work teaches you where to go next.
 
-### Understand what you use
+**Practice with attention.**  
+Repeating something only helps when I notice what could be better. I want each project to leave me with a little more understanding.
 
-Abstractions are useful, but I like knowing what sits beneath them. Following a problem down a layer often teaches me more than immediately reaching for another tool.
+**Stay a beginner somewhere.**  
+There is always a tool, a system, or an idea I don’t understand yet. That gives me a reason to keep exploring.
 
-### Treat the details as part of the work
+**Make room for simplicity.**  
+A smaller interface, a clearer function, a better name. Improvement often comes from removing what gets in the way.
 
-Readable code, useful error messages, consistent spacing, and responsive controls all contribute to the same experience. Care shows up in small decisions.
+**Care about the unseen work.**  
+How code reads, how errors are handled, and how a project is organised matter long after the first screenshot.
 
-### Let curiosity produce something
-
-Reading gives me a starting point. Building gives me questions I would never have thought to ask.
-
-I try to turn curiosity into a small, concrete experiment.
-
-### Leave room to change your mind
-
-The first implementation is a way to test an idea. Once I understand the problem better, I want the freedom to simplify, revise, or start again.
-
-### Keep a life outside the editor
-
-Observation feeds the work. Art, animation, ordinary objects, and quiet moments can teach something about rhythm, structure, and attention.
+**Let progress take its time.**  
+Some days produce a feature. Other days produce an explanation for why something broke. Both move the work forward.
 
 <br />
 
-<p align="center">
-  <a href="https://tenor.com/view/anime-clouds-night-gif-14847675">
-    <img src="https://media1.tenor.com/m/GO9W_uTMvA0AAAAd/anime-clouds.gif" width="600" alt="Animated clouds beneath a starry night sky" />
-  </a>
-</p>
+## What Keeps Me Curious
 
-<p align="center">
-  <sub>There is always more to notice.</sub>
-</p>
-
-<br />
-
-## How I Approach a Project
-
-| Step | What I’m looking for |
-| :--- | :--- |
-| **Observe** | What feels awkward, missing, or unnecessarily complicated? |
-| **Understand** | How does it work, and what constraints matter? |
-| **Prototype** | What is the smallest version that tests the idea? |
-| **Refine** | What needs to become clearer, faster, or easier to use? |
-| **Reflect** | What did this teach me, and what would I change next time? |
-
-Progress is often a collection of small improvements: a bug understood, a confusing function simplified, an interaction that finally feels right.
-
-<br />
-
-## Things I Keep Coming Back To
-
-- How much can an interface communicate before someone clicks?
-- What makes a native application feel immediate?
-- When does an abstraction help, and when does it hide the problem?
-- How can motion explain what changed?
-- What can I remove while keeping the idea intact?
-- What would I build if I followed curiosity a little further?
+- How a few pixels can change the feel of an interface
+- What happens between an input and the frame on screen
+- Why one abstraction makes a problem easier to understand
+- How to make software feel clear and responsive
+- What a small experiment might become
 
 <br />
 
 ## GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/grejlovescode">
-    <img src="https://github-readme-stats.vercel.app/api?username=grejlovescode&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=e6edf3&amp;icon_color=8b949e&amp;text_color=9da7b3" width="480" alt="GREJ’s GitHub statistics" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=grejlovescode&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=eeeeee&amp;icon_color=aaaaaa&amp;text_color=bbbbbb" width="460" alt="GREJ’s GitHub statistics" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/grejlovescode">
-    <img src="https://streak-stats.demolab.com?user=grejlovescode&amp;hide_border=true&amp;background=0D1117&amp;ring=E6EDF3&amp;fire=E6EDF3&amp;currStreakLabel=E6EDF3&amp;sideLabels=9DA7B3&amp;dates=8B949E&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3" width="480" alt="GREJ’s GitHub contribution streak" />
-  </a>
+  <img src="https://streak-stats.demolab.com?user=grejlovescode&amp;hide_border=true&amp;background=0D1117&amp;ring=EEEEEE&amp;fire=EEEEEE&amp;currStreakLabel=EEEEEE&amp;sideLabels=BBBBBB&amp;dates=888888&amp;currStreakNum=EEEEEE&amp;sideNums=EEEEEE" width="460" alt="GREJ’s GitHub contribution streak" />
 </p>
 
 <br />
@@ -206,37 +133,21 @@ Progress is often a collection of small improvements: a bug understood, a confus
 ---
 
 <p align="center">
-  <a href="https://tenor.com/view/anime-gif-anime-star-sky-night-gif-19979457">
-    <img src="https://media1.tenor.com/m/ZKJCPUCSB_AAAAAd/anime-gif-anime.gif" width="440" alt="An animated window looking out onto the night sky" />
-  </a>
-</p>
-
-<br />
-
-<p align="center">
-  <b>Still learning. Still making things.</b>
+  <b>Still building. Still learning.</b>
 </p>
 
 <p align="center">
-  Some projects become tools.<br />
-  Some become lessons.<br />
-  Both give me a reason to keep building.
-</p>
-
-<p align="center">
-  <a href="https://github.com/grejlovescode?tab=repositories">Explore the work</a>
+  <a href="https://github.com/grejlovescode?tab=repositories">Repositories</a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/grejlovescode">Find me on GitHub</a>
+  <a href="https://github.com/grejlovescode">GitHub</a>
 </p>
 
-<br />
-
 <p align="center">
-  <samp>GREJ / TO BE CONTINUED</samp>
+  <sub>つづく — to be continued</sub>
 </p>
 
 <!--
-GIF source pages are linked around each image.
-Artwork belongs to its respective creators.
-GitHub statistics are supplied by external services and may occasionally be unavailable.
+Manga artwork: Vagabond by Takehiko Inoue; Berserk by Kentaro Miura.
+GIFs hosted by Tenor. Artwork and edits belong to their respective creators.
+Activity cards depend on external services.
 -->
