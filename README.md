@@ -1,127 +1,100 @@
- <div align="center">
+<p align="center">
+  <img src="./assets/grej-cover.svg" width="100%" alt="GREJ — Developer. Builder. Observer." />
+</p>
 
-<img src="YOUR_MANGA_BANNER_GIF_URL" width="100%" alt="GREJ — Black Chapter"/>
+<p align="center">
+  <samp>NATIVE APPLICATIONS &nbsp; / &nbsp; INTERFACES &nbsp; / &nbsp; THE WEB</samp>
+</p>
 
-<br/>
-
-# GREJ
-
-### 黒 · BLACK CHAPTER
-
-**DEVELOPER / BUILDER / OBSERVER**
-
-*Building quietly. Thinking endlessly.*
-
-[GitHub](https://github.com/grejlovescode) · [Repositories](https://github.com/grejlovescode?tab=repositories)
-
-</div>
+<p align="center">
+  <a href="#01--the-person-behind-the-panels">ABOUT</a> &nbsp; · &nbsp;
+  <a href="#02--tools-of-the-trade">STACK</a> &nbsp; · &nbsp;
+  <a href="#03--ongoing-arcs">PROJECTS</a> &nbsp; · &nbsp;
+  <a href="https://github.com/grejlovescode?tab=repositories">REPOSITORIES ↗</a>
+</p>
 
 ---
 
-<div align="center">
+### 01 / THE PERSON BEHIND THE PANELS
 
-`CHAPTER 001` — THE AUTHOR
+I’m **GREJ**. I build interfaces and native applications, explore how systems work, and follow interesting ideas into code.
 
-</div>
+Most of my work lives between **low-level logic and visual detail**: C++, custom UI, web experiments, and the small decisions that make an interface feel right.
 
-### A little about me.
+<p align="center">
+  <a href="https://tenor.com/view/manga-anime-gif-22172322">
+    <img src="https://media1.tenor.com/m/0vM-efogU0QAAAAd/manga-anime.gif" width="498" alt="Animated black-and-white manga eye panel" />
+  </a>
+  <br />
+  <sub>OBSERVE THE DETAILS. BUILD THE IDEA.</sub>
+</p>
 
-I build things because curiosity rarely leaves me alone.
+### 02 / TOOLS OF THE TRADE
 
-I'm a developer interested in native applications, interface engineering, system-level programming, and web technologies.
+| Discipline | Toolkit |
+| :--- | :--- |
+| **Native & systems** | C++ · Win32 · DX11 |
+| **Interface work** | ImGui · C# |
+| **Web** | React · Next.js · Node.js |
+| **Scripting & experiments** | Python |
 
-I care about how things work, how they feel, and how they're presented.
+### 03 / ONGOING ARCS
 
-- Native Windows application development
-- Custom interfaces and UI engineering
-- Systems programming and experimentation
-- Web development and digital experiences
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>01 — INTERFACES</h4>
+      <p>Custom UI, pixels, logic, and motion. Exploring how an interface looks, behaves, and feels.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>02 — SYSTEMS</h4>
+      <p>Close to the machine. Following the details to understand what makes things work.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>03 — WEB</h4>
+      <p>Frontend and backend ideas, turned into something you can open and use.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>04 — EXPERIMENTS</h4>
+      <p>Small prototypes, unfamiliar tools, and ideas that don’t need a roadmap yet.</p>
+    </td>
+  </tr>
+</table>
 
----
+<p align="right">
+  <a href="https://github.com/grejlovescode?tab=repositories">
+    <strong>EXPLORE THE REPOSITORIES →</strong>
+  </a>
+</p>
 
-<div align="center">
+### 04 / BETWEEN THE COMMITS
 
-`CHAPTER 002` — THE ARSENAL
-
-</div>
-
-### Technologies & tools
-
-<div align="center">
-
-**LANGUAGES**
-
-![C++](https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white)
-
-**NATIVE DEVELOPMENT**
-
-![ImGui](https://img.shields.io/badge/ImGui-111111?style=for-the-badge)
-![DirectX 11](https://img.shields.io/badge/DirectX_11-111111?style=for-the-badge)
-![Win32](https://img.shields.io/badge/Win32-111111?style=for-the-badge)
-
-**WEB DEVELOPMENT**
-
-![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-</div>
-
----
-
-<div align="center">
-
-`CHAPTER 003` — THE WORK
-
-</div>
-
-### Different worlds. One mind.
-
-| 01 / INTERFACES | 02 / SYSTEMS |
-|:---|:---|
-| Custom UI, ImGui, interaction and motion | Native applications and low-level programming |
-
-| 03 / WEB | 04 / EXPERIMENTS |
-|:---|:---|
-| Frontend, backend and digital products | Unfinished ideas and unusual concepts |
-
----
-
-<div align="center">
-
-<img src="YOUR_SECOND_MANGA_GIF_URL" width="75%" alt="Manga intermission"/>
-
-*「 The work speaks when words fall short. 」*
-
-</div>
+<details>
+  <summary><strong>Open the activity log</strong></summary>
+  <br />
+  <p align="center">
+    <a href="https://github.com/grejlovescode">
+      <img src="https://github-readme-stats.vercel.app/api?username=grejlovescode&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=f0f0f0&amp;icon_color=a3a3a3&amp;text_color=c9c9c9" width="480" alt="GREJ’s GitHub statistics" />
+    </a>
+  </p>
+  <p align="center">
+    <img src="https://streak-stats.demolab.com?user=grejlovescode&amp;hide_border=true&amp;background=0D1117&amp;ring=E5E5E5&amp;fire=E5E5E5&amp;currStreakLabel=E5E5E5&amp;sideLabels=C9C9C9&amp;dates=8B949E&amp;currStreakNum=F0F0F0&amp;sideNums=F0F0F0" width="480" alt="GREJ’s GitHub contribution streak" />
+  </p>
+</details>
 
 ---
 
-<div align="center">
+<p align="center">
+  <samp>STILL BUILDING. STILL OBSERVING.</samp><br />
+  <sub>— TO BE CONTINUED —</sub>
+</p>
 
-`CHAPTER 004` — THE RECORD
+<!--
+Manga GIF source:
+https://tenor.com/view/manga-anime-gif-22172322
+Uploader: Mina2002.
 
-### GitHub activity
-
-<img src="https://github-readme-stats.vercel.app/api?username=grejlovescode&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF" width="95%" alt="GitHub statistics"/>
-
-<img src="https://streak-stats.demolab.com?user=grejlovescode&hide_border=true&background=0D0D0D&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" width="95%" alt="GitHub streak"/>
-
-</div>
-
----
-
-<div align="center">
-
-`FINAL PAGE`
-
-# GREJ.
-
-**Still becoming. Never finished.**
-
-<sub>DEVELOPED WITH CURIOSITY · GREJ © 2026</sub>
-
-</div>
+Activity cards use external services and may occasionally be unavailable.
+-->
