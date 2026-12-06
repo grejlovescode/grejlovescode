@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">GREJ — Developer, builder, observer</title>
+  <desc id="desc">Black and white manga-inspired title card with halftone panels and diagonal speed lines.</desc>
+  <defs>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#111"/></pattern>
+    <clipPath id="right"><path d="M900 16H1184V344H816Z"/></clipPath>
+  </defs>
+  <path fill="#f5f3ed" d="M0 0h1200v360H0z"/>
+  <path fill="none" stroke="#111" stroke-width="7" d="M16 16h1168v328H16z"/>
+  <path fill="url(#dots)" d="M16 16h310L242 344H16z"/>
+  <path fill="#111" d="M900 16h284v328H816z"/>
+  <g clip-path="url(#right)" stroke="#f5f3ed" fill="none">
+    <path stroke-width="2" d="M740 210L1200 30M740 210L1200 75M740 210L1200 120M740 210L1200 305M740 210L1200 350"/>
+    <path stroke-width="5" d="M740 210L1200 0M740 210L1200 160M740 210L1200 255M740 210L1200 390"/>
+  </g>
+  <path d="M72 63h204v42H72z" fill="#111"/>
+  <text x="89" y="91" fill="#fff" font-family="monospace" font-size="18" letter-spacing="2">VOL. 01 / GREJ</text>
+  <path fill="#f5f3ed" stroke="#111" stroke-width="5" d="M261 114L858 94 820 270 224 286Z"/>
+  <text x="293" y="243" fill="#111" font-family="Arial Black,Arial,sans-serif" font-size="158" font-weight="900" letter-spacing="-9">GREJ</text>
+  <text x="294" y="312" fill="#111" font-family="monospace" font-size="17" letter-spacing="2">DEVELOPER. BUILDER. OBSERVER.</text>
+  <path d="M945 57h190v76H945z" fill="#f5f3ed" stroke="#111" stroke-width="4"/>
+  <text x="1040" y="88" text-anchor="middle" fill="#111" font-family="monospace" font-size="16" font-weight="bold">IDEAS INTO</text>
+  <text x="1040" y="113" text-anchor="middle" fill="#111" font-family="monospace" font-size="19" font-weight="bold">INTERFACES.</text>
+</svg>
