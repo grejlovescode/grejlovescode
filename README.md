@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/grej-cover.svg" width="100%" alt="GREJ — Developer. Builder. Observer." />
+  <img src="https://raw.githubusercontent.com/grejlovescode/grejlovescode/main/download.svg" width="100%" alt="GREJ — Developer. Builder. Observer." />
 </p>
 
 <p align="center">
