@@ -4,7 +4,6 @@
 <tr>
 <td width="70%" valign="top">
 
-<h1>hi, i'm GREJ ﹒ʬʬ</h1>
 
 <blockquote>
   <i>developer & interface enthusiast</i>
