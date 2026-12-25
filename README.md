@@ -39,12 +39,10 @@ I build things, break things, and spend questionable amounts of time making inte
 </td>
 <td width="50%" valign="top" align="center">
 
-<h3>⌁ discord presence</h3>
-
-<!-- Replace this with your own Discord bot's widget/API image URL -->
-<img src="YOUR_DISCORD_BOT_WIDGET_URL" width="100%" alt="Discord presence" />
-
-</td>
+ <a href="[https://discord.com/users/200770268778463233](https://discord.com/users/1268142845785800707)" target="_blank">
+        <img src="https://lanyard.cnrad.dev/api/200770268778463233?theme=dark&bg=282A36&borderRadius=12px&animated=true" width="440" alt="discord presence" />
+      </a>
+    
 </tr>
 </table>
 
