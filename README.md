@@ -1,103 +1,87 @@
-<img align="right" src="./manga.png" width="290" alt="Black-and-white manga portrait" />
+# hi, i'm GREJ ﹒ʬʬ
 
-<br />
+<table>
+<tr>
+<td width="70%" valign="top">
 
-<samp>DEVELOPER / BUILDER / OBSERVER</samp>
-
-<h1>G R E J</h1>
-
-<p>
-  <em>A little closer to the machine.<br />
-  A little more careful with the details.</em>
-</p>
-
-<p>
-  I build native applications, custom interfaces,<br />
-  and experiments for the web.
-</p>
-
-<p>
-  Drawn to thoughtful design, low-level systems,<br />
-  and ideas worth staying curious about.
-</p>
-
-<a href="https://github.com/grejlovescode?tab=repositories">Explore my work ↗</a>
-
-<br clear="all" />
-<br />
-
----
-
-<h3>01 &nbsp; / &nbsp; craft</h3>
-
-<p>
-  <b>Interfaces.</b> Pixels, behaviour, and motion.<br />
-  <b>Systems.</b> Understanding what happens underneath.<br />
-  <b>Web.</b> Turning an idea into something usable.<br />
-  <b>Experiments.</b> Following a question far enough to learn.
-</p>
-
-<br />
-
-<h3>02 &nbsp; / &nbsp; tools</h3>
-
-<p>
-  <code>C++</code>
-  <code>C#</code>
-  <code>Python</code>
-  <code>JavaScript</code>
-</p>
-
-<p>
-  <samp>NATIVE</samp><br />
-  ImGui &nbsp; · &nbsp; DirectX 11 &nbsp; · &nbsp; Win32
-</p>
-
-<p>
-  <samp>WEB</samp><br />
-  React &nbsp; · &nbsp; Next.js &nbsp; · &nbsp; Node.js
-</p>
-
-<br />
-
-<h3>03 &nbsp; / &nbsp; perspective</h3>
+<h1>hi, i'm GREJ ﹒ʬʬ</h1>
 
 <blockquote>
-  Build things that deserve the attention they ask for.
+  <i>developer & interface enthusiast</i>
 </blockquote>
 
-<p>
-  I like software that feels considered: clear enough to understand,
-  responsive enough to trust, and simple enough to keep improving.
-</p>
+I build things, break things, and spend questionable amounts of time making interfaces look right.
 
-<p>
-  Learn the fundamentals. Question the obvious.<br />
-  Keep enough patience to get the small things right.
-</p>
+</td>
+<td width="30%" align="center">
 
-<br />
+<a href="https://github.com/grejlovescode">
+  <img src="YOUR_ANIME_IMAGE_URL" width="180" alt="GREJ artwork" />
+</a>
 
-<details>
-  <summary><samp>04 / ACTIVITY</samp></summary>
-  <br />
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=grejlovescode&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=e6edf3&amp;icon_color=8b949e&amp;text_color=9da7b3"
-    width="440"
-    alt="GREJ's GitHub statistics"
-  />
-  <br />
-  <img
-    src="https://streak-stats.demolab.com?user=grejlovescode&amp;hide_border=true&amp;background=0D1117&amp;ring=E6EDF3&amp;fire=E6EDF3&amp;currStreakLabel=E6EDF3&amp;sideLabels=9DA7B3&amp;dates=8B949E&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3"
-    width="440"
-    alt="GREJ's GitHub contribution streak"
-  />
-</details>
+</td>
+</tr>
+</table>
 
-<br />
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td width="50%" valign="top">
 
----
+<h3>⚙ current focus</h3>
+
+﹒ᶻzㅤbuilding with **C++ & Rust**
+
+﹒⟡ㅤ**creative development**
+
+﹒♡ㅤnative apps & custom interfaces
+
+﹒☕ㅤlate nights & chill playlists
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<h3>⌁ discord presence</h3>
+
+<!-- Replace this with your own Discord bot's widget/API image URL -->
+<img src="YOUR_DISCORD_BOT_WIDGET_URL" width="100%" alt="Discord presence" />
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<h3>✧ technologies</h3>
+
+`C++` · `C#` · `Rust` · `Python` · `TypeScript`
+
+`Dear ImGui` · `DX11` · `Win32` · `React` · `Next.js`
+
+<br>
+
+<h3>✧ statistics</h3>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+<tr>
+<td width="50%" align="center">
+
+<a href="https://github.com/grejlovescode">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=grejlovescode&theme=dark&hide_border=true&background=0D0D0D&ring=E12D3C&fire=E12D3C&currStreakLabel=E12D3C&sideLabels=FFFFFF&dates=888888" width="100%" alt="GitHub streak" />
+</a>
+
+</td>
+<td width="50%" align="center">
+
+<a href="https://github.com/grejlovescode">
+<img src="https://github-readme-stats.vercel.app/api?username=grejlovescode&show_icons=true&theme=dark&hide_border=true&bg_color=0D0D0D&title_color=E12D3C&text_color=FFFFFF&icon_color=E12D3C&include_all_commits=true" width="100%" alt="GitHub statistics" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<br>
 
 <p align="center">
-  <sub>GREJ &nbsp; / &nbsp; a work in progress.</sub>
+  <i>building quietly. figuring things out.</i>
 </p>
