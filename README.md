@@ -1,4 +1,4 @@
-# hi, i'm GREJ ﹒ʬʬ
+# hi, i'm GREJ ﹒
 
 <table>
 <tr>
