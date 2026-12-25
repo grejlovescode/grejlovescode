@@ -16,7 +16,7 @@ I build things, break things, and spend questionable amounts of time making inte
 <td width="30%" align="center">
 
 <a href="https://github.com/grejlovescode">
-  <img src="https://github.com/grejlovescode/grejlovescode/blob/main/d529b0d09fe9b0120ac651f29ec7705b.jpg" width="180" alt="GREJ" />
+  <img src="https://github.com/grejlovescode/grejlovescode/blob/main/be2b77aa5965f530cd92f2acc2e5dceb.png" width="180" alt="GREJ" />
 </a>
 
 </td>
