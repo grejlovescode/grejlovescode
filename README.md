@@ -40,7 +40,7 @@ I build things, break things, and spend questionable amounts of time making inte
 <td width="50%" valign="top" align="center">
 
  <a href="https://discord.com/users/1268142845785800707" target="_blank">
-        <img src="https://lanyard.cnrad.dev/api/200770268778463233?theme=dark&bg=282A36&borderRadius=12px&animated=true" width="440" alt="discord presence" />
+        <img src="https://lanyard.cnrad.dev/api/1268142845785800707?theme=dark&bg=282A36&borderRadius=12px&animated=true" width="440" alt="discord presence" />
       </a>
     
 </tr>
